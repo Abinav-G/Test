@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>690</x>
+      <y>50</y>
+      <w>230</w>
+      <h>280</h>
+    </coordinates>
+    <panel_attributes>Package::Model
+className::hardware
+--
+id: Long
+PCModel : String
+RAM: int
+GPU: String
+VRAM : int
+--
+createHardware()
+updateHardware()
+fetchHardware()
+deleteHardware()
+--
+Responsibilities
+-- Insert hardware into DB 
+-- Update hardware Data into DB
+-- Reterive hardware data from DB
+-- Delete hardware from DB</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>220</x>
+      <y>50</y>
+      <w>210</w>
+      <h>250</h>
+    </coordinates>
+    <panel_attributes>Package::Model
+className::Game
+--
+id: Long
+name: String
+genre: String
+--
+createGame()
+updateGame()
+fetchGame()
+deleteGame()
+--
+Responsibilities
+-- Insert Game into DB 
+-- Update Game Data into DB
+-- Reterive Game data from DB
+-- Delete Game from DB</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>240</x>
+      <y>440</y>
+      <w>230</w>
+      <h>250</h>
+    </coordinates>
+    <panel_attributes>Package::Model
+className::user
+--
+id: Long
+name : String
+email : String
+--
+createUser()
+updateUser()
+fetchUser()
+deleteUser()
+--
+Responsibilities
+-- Insert User into DB 
+-- Update User Data into DB
+-- Reterive User data from DB
+-- Delete User from DB</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>330</x>
+      <y>320</y>
+      <w>460</w>
+      <h>140</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>440.0;10.0;10.0;120.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>420</x>
+      <y>150</y>
+      <w>290</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>270.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+</diagram>
